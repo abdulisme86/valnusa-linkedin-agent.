@@ -1,0 +1,43 @@
+
+{
+  "regions": [
+    "Indonesia",
+    "ASEAN",
+    "Asia Pacific",
+    "Global"
+  ],
+  "industries": [
+    "Mining & Minerals",
+    "Cement & Building Materials",
+    "Oil & Gas",
+    "Power & Energy",
+    "Water & Wastewater",
+    "Manufacturing",
+    "Petrochemical & Chemical",
+    "Pulp & Paper",
+    "Food & Beverage",
+    "Steel & Metal Processing",
+    "Marine & Shipbuilding",
+    "Infrastructure & Utilities"
+  ],
+  "topics": [
+    "Industrial Maintenance",
+    "Asset Management",
+    "Reliability Engineering",
+    "Predictive Maintenance",
+    "Condition Monitoring",
+    "Industrial Automation",
+    "Instrumentation & Control",
+    "IIoT & Smart Manufacturing",
+    "Rotating Equipment",
+    "Pumps, Valves & Compressors",
+    "Electrical & Mechanical Engineering",
+    "Industrial Safety"
+  ],
+  "language": [
+    "English",
+    "Indonesian"
+  ],
+  "frequency": "daily",
+  "max_articles_per_run": 30
+}
